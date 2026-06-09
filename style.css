@@ -1,0 +1,27 @@
+aside {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+aside h1 span {
+    color:rgba(255, 86, 120, 1);
+}
+
+span {
+    color:rgba(255, 86, 120, 1);
+}
+
+main{
+width: 600px;
+height: 520px;
+border: 1px solid rgb(0, 0, 0);
+
+}
+main h2{
+    max-width: 400px;
+    font-size: 36px;
+}
